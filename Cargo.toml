@@ -2,6 +2,7 @@
 name = "ytt"
 version = "0.1.0"
 edition = "2024"
+license = "CC0-1.0"
 description = "YouTube в терминале: видео через протокол Kitty"
 
 [dependencies]
